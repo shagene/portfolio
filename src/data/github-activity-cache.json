@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "dataAsOf": "2026-11-30",
+  "dataAsOf": "2026-12-07",
   "source": "committed-cache",
   "provenance": "Authenticated GitHub GraphQL snapshot committed for graceful build fallback.",
   "range": {
-    "from": "2025-12-01",
-    "to": "2026-11-30"
+    "from": "2025-12-08",
+    "to": "2026-12-07"
   },
   "accounts": [
     {
@@ -15,22 +15,22 @@
       "publicRepos": 39,
       "visibleContributions": 4,
       "restrictedContributions": 0,
-      "latestPublicPush": "2026-11-23T22:40:20Z"
+      "latestPublicPush": "2026-12-01T00:06:06Z"
     },
     {
       "login": "semperdigitalsolutions",
       "label": "Semper Digital Solutions",
       "profileUrl": "https://github.com/semperdigitalsolutions",
       "publicRepos": 12,
-      "visibleContributions": 7045,
-      "restrictedContributions": 7025,
+      "visibleContributions": 7098,
+      "restrictedContributions": 7078,
       "latestPublicPush": "2026-08-18T17:02:36Z"
     }
   ],
   "combined": {
-    "visibleContributions": 7049,
+    "visibleContributions": 7102,
     "publicContributions": 24,
-    "restrictedContributions": 7025,
+    "restrictedContributions": 7078,
     "publicRepos": 51,
     "topLanguages": [
       {
@@ -58,36 +58,8 @@
         "bytes": 239942
       }
     ],
-    "latestPublicActivity": "2026-11-23T22:40:20Z",
+    "latestPublicActivity": "2026-12-01T00:06:06Z",
     "calendar": [
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 2
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
-      {
-        "date": "2025-12-07",
-        "count": 0
-      },
       {
         "date": "2025-12-08",
         "count": 0
@@ -1518,6 +1490,34 @@
       },
       {
         "date": "2026-11-30",
+        "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 53
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
+      },
+      {
+        "date": "2026-12-07",
         "count": 0
       }
     ]
